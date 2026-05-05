@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial;
+    background-color: rgb(151, 149, 224);
+    margin: 0;
+    
+}
+
+header {
+    text-align: center;
+    padding: 15px;
+    color: black;
+    text-decoration:dotted;
+}
+
+.about {
+    
+    text-align: justify;
+}
+
+
+.contact {
+    text-transform: none;
+}
+section {
+    background-collapse: collapse;
+    color: black;
+    text-decoration: solid;
+    padding: 10px;
+    text-transform: capitalize;
+
+}
+
+div {
+    background-color: white;
+    width:100%;
+    margin:20px;
+}
+table {
+    width: 100%;
+    border-radius: 2px;
+    
+
+}
+
+table,th,td {
+    border: 1px solid black;
+    text-transform: capitalize;
+    padding: 20px;
+    margin: 15px;
+    
+
+}
+
+th ,td{
+    width: 15px;
+    height:10px;
+}
+
+footer {
+    background-color:White;
+    text-align:center;
+
+}
